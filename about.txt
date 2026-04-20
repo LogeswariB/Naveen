@@ -1,0 +1,24 @@
+My Personal Profile
+
+Name: Logeswari B
+Course: Electronics and Communication Engineering
+
+About Me:
+Hello! My name is Logeswari. I am an ECE student.
+I am interested in technology and web development.
+I enjoy learning new skills and working on projects.
+
+Skills:
+- Basic HTML
+- Communication Skills
+- Problem Solving
+
+Hobbies:
+- Listening to music
+- Learning new things
+- Watching tech videos
+
+Goal:
+To become a successful software developer.
+
+Thank you for visiting my profile!
